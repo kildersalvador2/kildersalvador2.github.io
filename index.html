@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kilder Salvador | Desenvolvedor Web</title>
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #2563eb;
+      --bg: #f8fafc;
+      --text: #1e293b;
+      --light: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--primary), #020617);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header h2 {
+      font-weight: 400;
+      color: #c7d2fe;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: var(--secondary);
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      margin: 5px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h3 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      color: var(--light);
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    .skill-card h4 {
+      margin-bottom: 10px;
+      color: var(--secondary);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project h4 {
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      color: var(--light);
+      margin-bottom: 15px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin-bottom: 20px;
+      color: var(--light);
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer p {
+      color: #cbd5f5;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <h1>Kilder Salvador</h1>
+      <h2>Desenvolvedor Web | Programador</h2>
+      <p>
+        Transformo ideias em soluções digitais modernas, funcionais e escaláveis.
+        Focado em desenvolvimento web e evolução constante na programação.
+      </p>
+      <a href="#projects" class="btn">Ver Projetos</a>
+      <a href="#contact" class="btn">Contacto</a>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h3>Sobre Mim</h3>
+    <p>
+      Sou estudante do Curso Técnico de Informática no Instituto Politécnico Industrial de Luanda.
+      Tenho paixão por tecnologia, desenvolvimento web e programação, com foco em criar interfaces
+      modernas, responsivas e bem estruturadas. Estou em constante aprendizagem, especialmente em
+      JavaScript e Python, com o objetivo de atuar em empresas de tecnologia a nível global.
+    </p>
+  </section>
+
+  <section>
+    <h3>Habilidades</h3>
+    <div class="skills">
+      <div class="skill-card">
+        <h4>Front-End</h4>
+        <p>HTML5, CSS3, Flexbox, Grid, Responsividade</p>
+      </div>
+
+      <div class="skill-card">
+        <h4>JavaScript</h4>
+        <p>Lógica, DOM, interatividade e fundamentos sólidos</p>
+      </div>
+
+      <div class="skill-card">
+        <h4>Python</h4>
+        <p>Fundamentos, automação e lógica de programação</p>
+      </div>
+
+      <div class="skill-card">
+        <h4>Ferramentas</h4>
+        <p>Git, GitHub, VS Code, DevTools</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Projetos</h3>
+    <div class="projects">
+
+      <div class="project">
+        <div>
+          <h4>Portfólio Pessoal</h4>
+          <p>
+            Site profissional responsivo para apresentação de perfil,
+            habilidades e projetos.
+          </p>
+          <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript</p>
+        </div>
+        <a href="#" class="btn">GitHub</a>
+      </div>
+
+      <div class="project">
+        <div>
+          <h4>Sistema de Gestão Simples</h4>
+          <p>
+            Aplicação básica focada em lógica, estrutura de dados
+            e organização de informações.
+          </p>
+          <p><strong>Tecnologias:</strong> JavaScript, Python</p>
+        </div>
+        <a href="#" class="btn">GitHub</a>
+      </div>
+
+      <div class="project">
+        <div>
+          <h4>Projeto Académico</h4>
+          <p>
+            Modelação de base de dados e regras de negócio
+            aplicadas a um sistema real.
+          </p>
+          <p><strong>Tecnologias:</strong> MER, SQL (conceitos)</p>
+        </div>
+        <a href="#" class="btn">Detalhes</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h3>Contacto</h3>
+    <p>
+      Interessado em trabalhar comigo ou saber mais?
+      Vamos conversar.
+    </p>
+    <p>
+      📧 Email: kildersalvador2@email.com <br>
+      💻 GitHub: github.com/kildersalvador <br>
+      🔗 LinkedIn: linkedin.com/in/kildersalvador
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 — Kilder Salvador | Desenvolvedor Web</p>
+  </footer>
+
+</body>
+</html>
